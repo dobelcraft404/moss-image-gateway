@@ -1,0 +1,43 @@
+{
+  "backend": "moss",
+  "model_dir": "F:/models/MOSS image/MOSS-Image-Base",
+  "model_name": "moss-image",
+  "host": "127.0.0.1",
+  "port": 8765,
+  "api_key": "",
+  "preload": true,
+  "device": "auto",
+  "offload": "auto",
+  "default_profile": "fast",
+  "allow_exact_sizes": true,
+  "output_dir": "outputs",
+  "max_queue": 16,
+  "task_ttl_seconds": 3600,
+  "sync_timeout_seconds": 232,
+  "profiles": {
+    "fast": {
+      "label": "快速 · 512px / 8 步",
+      "max_side": 512,
+      "max_pixels": 262144,
+      "steps": 8
+    },
+    "balanced": {
+      "label": "均衡 · 768px / 16 步",
+      "max_side": 768,
+      "max_pixels": 589824,
+      "steps": 16
+    },
+    "quality": {
+      "label": "精细 · 1024px / 28 步",
+      "max_side": 1024,
+      "max_pixels": 1048576,
+      "steps": 28
+    },
+    "native": {
+      "label": "原生 · 1024px / 50 步",
+      "max_side": 1024,
+      "max_pixels": 1048576,
+      "steps": 50
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Extra packages needed by the real local MOSS-Image backend (CUDA build).
+# Install a torch build matching your GPU/driver first if the default wheel
+# is not appropriate for your machine, then install the rest.
+torch>=2.4
+diffusers>=0.35
+transformers>=4.50
+accelerate>=1.0
+safetensors>=0.4
+huggingface_hub>=0.25
+numpy>=1.26

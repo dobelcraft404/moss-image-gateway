@@ -1,0 +1,19 @@
+# machine-specific configuration (model paths, optional API key)
+config.local.json
+
+# runtime artefacts
+outputs/
+*.log
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+*.tmp
+.DS_Store
+
+# local browser automation profile and test captures
+.chrome-profile/
+outputs/
+screenshots/*-debug.png

@@ -341,4 +341,6 @@ python -m unittest discover -s tests -t . -v
 
 ## 11. 许可
 
-MIT，见 [LICENSE](LICENSE)。MOSS-Image 模型权重与上游代码遵循其各自许可，本仓库不包含权重。
+- **本仓库原创代码**：MIT，见 [LICENSE](LICENSE)。
+- **改编自上游的单个文件**：`moss_gateway/backends/offload.py` 改编自 [OpenMOSS/MOSS-Image](https://github.com/OpenMOSS/MOSS-Image) 的 `memory_offload.py`（Apache-2.0），保留了混合卸载算法并注明了修改处。许可证全文见 [LICENSES/Apache-2.0.txt](LICENSES/Apache-2.0.txt)，来源、修改说明与运行时依赖许可见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+- **模型权重**：本仓库不包含权重。MOSS-Image-Base 的模型卡标注权重与随附推理代码为 Apache-2.0；使用权重、上游代码或生成内容时仍应遵守适用法律及上游条款（本项目不构成法律意见）。

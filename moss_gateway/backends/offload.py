@@ -1,10 +1,17 @@
+# SPDX-License-Identifier: Apache-2.0
+#
+# Adapted from OpenMOSS/MOSS-Image ``memory_offload.py`` (Apache-2.0):
+# https://github.com/OpenMOSS/MOSS-Image/blob/6be4453024c5acae9dcd0a191e26ee524e743310/memory_offload.py
+# See THIRD_PARTY_NOTICES.md and LICENSES/Apache-2.0.txt.
 """Low-VRAM placement for MOSS-Image (8 GB laptops).
 
 Vendored, self-contained adaptation of the official MOSS-Image
-``memory_offload.enable_hybrid_offload`` design (MOSS-Image repository,
-Apache-2.0).  The DiT is kept in CPU RAM and streamed layer-by-layer to the
-GPU by Accelerate hooks, while the large text encoder / VAE weights are read
-from the original safetensors files on demand instead of staying resident.
+``memory_offload.py`` (Apache-2.0). The hybrid offload algorithm is retained;
+changes from upstream: type annotations, Path.expanduser(), explicit
+duplicate/missing checkpoint-tensor validation, and formatting.
+The DiT is kept in CPU RAM and streamed layer-by-layer to the GPU by
+Accelerate hooks, while the large text encoder / VAE weights are read from
+the original safetensors files on demand instead of staying resident.
 
 Keeping this file inside the gateway means the project works with only a
 model bundle directory; the upstream code checkout is not required at runtime.

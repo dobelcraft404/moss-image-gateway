@@ -35,3 +35,6 @@ moss-image-gateway = "moss_gateway.__main__:main"
 
 [tool.setuptools.packages.find]
 include = ["moss_gateway*"]
+
+[tool.setuptools]
+license-files = ["LICENSE", "LICENSES/*.txt", "THIRD_PARTY_NOTICES.md"]
